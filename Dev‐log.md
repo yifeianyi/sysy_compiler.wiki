@@ -32,3 +32,6 @@ AST结点可以分为两种：
 ### 2024-6-20
 完成AST结点重构，AST的结点类图大致如下：
 ![ed96f0649cd2506b32abe94949c3364](https://github.com/yifeianyi/2024_sysy_compiler/assets/24349897/d7ad59a4-422f-4866-ab9b-b9caa04de51b)
+
+### 2024-6-21
+实现表达式支持，目前支持运算：+、-、*、/
